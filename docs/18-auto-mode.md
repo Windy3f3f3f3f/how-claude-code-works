@@ -236,3 +236,5 @@ claude auto-mode critique          # 让模型审你写的规则
 ```
 
 > 来源：以上骨架、后缀、输出格式、注入措辞、critique 提示词来自对 2.1.201 客户端二进制的明文字符串抽取；规则桶来自本机 `claude auto-mode defaults`（2.1.201）。注入槽位（你的条件、你的 `CLAUDE.md`）以 `…` 占位，其余照原文。分类器背后跑的模型、阈值、以及 Anthropic 服务端是否二次改写这段提示词，均不可见。
+
+> **动手实践**：在 [claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) 里可以看到 Auto Mode 的一个最小可跑实现——把本章附录的分类器骨架 + 规则桶子集接成一个真能拦住 `git push origin main`、放行只读工具的两段式权限闸（快筛拦截后再结合会话意图做二审），含 reasoning-blind transcript 投影、`<block>` 解析的 fail-closed、以及 Auto 模式向子 agent 的传播。对比本章：教学版的规则桶取子集，不做 GrowthBook 灰度与 critique 元评估器。参见教程 [第 15 章：自治与续跑](https://github.com/Windy3f3f3f3f/claude-code-from-scratch/blob/main/docs/15-autonomy.md)。

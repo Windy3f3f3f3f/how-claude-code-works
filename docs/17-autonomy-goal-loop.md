@@ -325,3 +325,5 @@ Recurring tasks auto-expire after 7 days — they fire one final time, then are 
 
 Returns a job ID you can pass to CronDelete.
 ```
+
+> **动手实践**：在 [claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) 里可以看到 `/goal` 和 `/loop` 的一个最小可跑实现——`/goal` 的评估器回灌循环、`/loop` 的 interval 定时与 dynamic 自定节奏（含一个最小的 `schedule_wakeup` 工具）。对比本章的 Stop hook 封装与 KAIROS 调度基座，思考：教学版用会话内定时器代替 cron 引擎，丢掉了哪些护栏（jitter、7 天过期、跨会话持久、云端 routines）？参见教程 [第 15 章：自治与续跑](https://github.com/Windy3f3f3f3f/claude-code-from-scratch/blob/main/docs/15-autonomy.md)。

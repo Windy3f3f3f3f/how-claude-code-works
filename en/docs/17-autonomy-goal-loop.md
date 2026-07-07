@@ -325,3 +325,5 @@ Recurring tasks auto-expire after 7 days — they fire one final time, then are 
 
 Returns a job ID you can pass to CronDelete.
 ```
+
+> **Hands-on**: [claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) ships a minimal runnable implementation of `/goal` and `/loop` — `/goal`'s evaluator feedback loop, plus `/loop`'s fixed-interval timer and dynamic self-pacing (including a minimal `schedule_wakeup` tool). Compare it against this chapter's Stop-hook framing and KAIROS scheduler: which guardrails disappear when an in-session timer replaces the cron engine (jitter, 7-day expiry, cross-session persistence, cloud routines)? See [Chapter 15: Autonomy & Resumption](https://github.com/Windy3f3f3f3f/claude-code-from-scratch/blob/main/en/docs/15-autonomy.md).
