@@ -1,4 +1,5 @@
 - [首页](/)
+- [🎬 动画讲解](https://windy3f3f3f3f.github.io/how-claude-code-works/film/?lang=zh)
 - [10 分钟快速入门](/docs/quick-start.md)
 
 - **核心架构**

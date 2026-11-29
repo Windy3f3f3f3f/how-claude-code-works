@@ -9,6 +9,8 @@
 <p align="center">
   <a href="https://windy3f3f3f3f.github.io/how-claude-code-works/#/en/"><strong>📘 Read Online</strong></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://windy3f3f3f3f.github.io/how-claude-code-works/film/?lang=en"><strong>🎬 Explainer Film</strong></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="./README.md">中文</a>
 </p>
 
@@ -23,6 +25,14 @@ Claude Code is the most widely used AI coding agent today. It understands entire
 A community-circulating source snapshot of this 500K-line TypeScript codebase finally let us see — first-hand — what a real, production-grade Coding Agent actually looks like under the hood. **But where do you even start with 500K lines?**
 
 This project is the answer. We've distilled **15 topic-specific documents** covering every critical design decision, from the core agent loop to the security architecture. Whether you want to build your own AI agent or deeply understand how Claude Code works, this is the shortest path.
+
+## 🎬 Start with the explainer film: How Claude Code Works
+
+**[▶ Watch online](https://windy3f3f3f3f.github.io/how-claude-code-works/film/?lang=en)**: an interactive explainer in 10 scenes, about 23 minutes, in English or Chinese.
+
+It starts with a decoy repository that hides a credential-stealing script, then uses API requests and streaming events captured on a real machine to take apart Claude Code's main loop, the request body, the prompt cache, deferred tools, permissions and the sandbox, compaction, and subagents. The last scene is a tour of this repository's docs: every deep dive is clickable, and topics the film covers are tagged with their scene.
+
+Step through, go back, or autoplay; press `L` to switch language and `O` to see all scenes. The film was measured on Claude Code 2.1.332, while chapters 1–16 of the docs follow the March source snapshot, so details can differ. The companion project [claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) has an explainer film too, walking through its from-scratch source.
 
 ## System Architecture
 

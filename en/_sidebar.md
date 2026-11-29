@@ -1,4 +1,5 @@
 - [Home](/en/)
+- [🎬 Explainer film](https://windy3f3f3f3f.github.io/how-claude-code-works/film/?lang=en)
 - [10-Minute Quick Start](/en/docs/quick-start.md)
 
 - **Core Architecture**

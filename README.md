@@ -14,6 +14,8 @@
 
 [**📘 在线阅读文档**](https://windy3f3f3f3f.github.io/how-claude-code-works/#/)
 &nbsp;&nbsp;|&nbsp;&nbsp;
+[**🎬 动画讲解**](https://windy3f3f3f3f.github.io/how-claude-code-works/film/?lang=zh)
+&nbsp;&nbsp;|&nbsp;&nbsp;
 [English](./README_EN.md)
 
 <br/>
@@ -39,6 +41,14 @@ Claude Code 是目前使用最广泛的 AI 编程 Agent，也是我们认为最�
 <div align="center">
   <img alt="在线阅读文档网站截图" src="./assets/architecture.png" width="800" />
 </div>
+
+## 🎬 先看动画讲解：Claude Code 怎么干活
+
+**[▶ 在线观看](https://windy3f3f3f3f.github.io/how-claude-code-works/film/?lang=zh)**：一支可交互的讲解片，10 场、约 23 分钟，中文 / English 可切换。
+
+从一个藏着窃密脚本的诱饵仓库出发，用本机真实抓到的 API 请求和流式事件，拆开 Claude Code 的主循环、请求体、提示缓存、按需加载的工具、权限与沙箱、上下文压缩和子 Agent。最后一场是本仓库的文档导览：每篇专题都能直接点开，片中讲过的主题标出了对应场次。
+
+可以翻页、回看、自动播放；按 `L` 切换中英文，按 `O` 打开全部场景。片子基于 Claude Code 2.1.332 实测，文档第 1–16 篇基于 3 月源码快照，两者细节可能不同。配套项目 [claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) 也有一支讲解片，带你走一遍从零实现的源码。
 
 ## 🏗️ 系统架构
 
